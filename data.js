@@ -9,7 +9,7 @@ const CPL_CONFIG = {
   SHEET_ID: '1q0PuWfzKnrRvxC_mOJkIBwm7B18Y9zchovhm2HEQLGQ',
 
   // Apps Script web app /exec URL (from Deploy > New deployment > Web app)
-  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbycKH5xGHVxGidvbduXU2QeUaFCKcZVMH7gBkOyVfVbdZEWMunjZScOAC9wMwVXmTDF/exec',
+  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbycC6fAA3LR0tHdI06gfBPuzi-wX1uZDd55mm8dhsbBu5W-NIWrNuos5rj_gbKGKgZgYA/exec',
 
   // Shown in the header and used for CPL number prefixes
   SEASON: '2026',
